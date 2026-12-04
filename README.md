@@ -49,9 +49,4 @@
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayushbhardwaj2506&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" height="160"/>
-</p>
-
 <p align="center"><i>"Build it, break it, make it better."</i> ⚡</p>
-
