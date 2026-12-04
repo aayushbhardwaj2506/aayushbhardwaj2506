@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00D8FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Aayush+Bhardwaj+%F0%9F%91%8B;Building+AI+that+thinks+in+teams+%F0%9F%A4%96;Defence+tech+%C2%B7+LLMs+%C2%B7+Human-centred+design;Shipping+ideas%2C+not+just+code+%F0%9F%9A%80" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00D8FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Aayush+Bhardwaj+%F0%9F%91%8B;Building+AI+that+thinks+in+teams+%F0%9F%A4%96;Defence+tech+%C2%B7+LLMs+%C2%B7+Human-centred+design;Shipping+ideas%2C+not+just+code+%F0%9F%9A%80" alt="Typing intro"/>
 </p>
 
 <p align="center">
