@@ -1,15 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Code being pulled into a black hole" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00D8FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Aayush+Bhardwaj+%F0%9F%91%8B;Building+AI+that+thinks+in+teams+%F0%9F%A4%96;Defence+tech+%C2%B7+LLMs+%C2%B7+Human-centred+design;Shipping+ideas%2C+not+just+code+%F0%9F%9A%80" alt="Typing intro"/>
-</p>
-
-<p align="center">
-  <b>B.Tech CSE student · builder · relentlessly curious</b><br/>
-  I turn ambitious ideas into working systems: multi-agent AI, LLM-powered tools and products people actually use.<br/>
-  Driven by defence technology, bionics and biotech, and how software can push them forward.
+  <img src="assets/hero.svg" alt="Aayush Bhardwaj: Building AI that thinks in teams" width="100%"/>
 </p>
 
 <p align="center">
@@ -53,4 +43,6 @@
 
 ---
 
-<p align="center"><i>"Build it, break it, make it better."</i> ⚡</p>
+<p align="center">
+  <img src="assets/footer.svg" alt="Build it, break it, make it better." width="100%"/>
+</p>
