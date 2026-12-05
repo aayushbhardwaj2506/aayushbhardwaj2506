@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile.svg" alt="Aayush Bhardwaj: building AI that thinks in teams. Defence tech, LLMs and human-centred design." width="100%"/>
+  <img src="assets/profile.svg?v=editorial" alt="Aayush Bhardwaj: building AI that thinks in teams. Defence tech, LLMs and human-centred design." width="100%"/>
 </p>
 
 <p align="center">
