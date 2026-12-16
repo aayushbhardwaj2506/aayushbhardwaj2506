@@ -9,7 +9,6 @@ I build software where LLM agents work alongside deterministic code: the agents 
 | Project | What it is | Stack |
 |---|---|---|
 | [cyber-aayu](https://github.com/aayushbhardwaj2506/cyber-aayu) | Cyber range for evaluating AI defenders: multi-agent RL (MAPPO) agents against simulated attacks | Python, PyTorch, FastAPI, React |
-| [cedcs-final-](https://github.com/aayushbhardwaj2506/cedcs-final-) | Emergency hospital routing: AI agents advise, a deterministic core decides | Python, FastAPI, OpenStreetMap |
 | [SilentSpeak-AI](https://github.com/aayushbhardwaj2506/SilentSpeak-AI) | Gesture-to-speech with real-time hand, face and pose tracking, interpreted by an LLM | TypeScript, React, MediaPipe, FastAPI |
 | [CAMPUS-CONNECT](https://github.com/aayushbhardwaj2506/CAMPUS-CONNECT) | Campus social and academic network | Node.js, SQLite, Neo4j |
 | [campusassist](https://github.com/aayushbhardwaj2506/campusassist) | Modular campus service-request platform; v1 ships parcel pickup | React, TypeScript, Firebase |
