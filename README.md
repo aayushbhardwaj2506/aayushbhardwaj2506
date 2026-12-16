@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://github.com/aayushbhardwaj2506/cyber-aayu">cyber-aayu</a> ·
-  <a href="https://github.com/aayushbhardwaj2506/cedcs-final-">cedcs-final-</a> ·
   <a href="https://github.com/aayushbhardwaj2506/SilentSpeak-AI">SilentSpeak-AI</a> ·
   <a href="https://github.com/aayushbhardwaj2506/CAMPUS-CONNECT">CAMPUS-CONNECT</a> ·
   <a href="https://github.com/aayushbhardwaj2506/campusassist">campusassist</a> ·
